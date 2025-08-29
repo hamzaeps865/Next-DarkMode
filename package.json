@@ -1,0 +1,45 @@
+{
+  "name": "next-darkmode-lite",
+  "version": "0.1.0",
+  "description": "Dark mode hook + provider + CLI for Next.js (app router and pages router).",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "bin": {
+    "ndm": "./dist/cli/cli.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepare": "npm run build"
+  },
+  "keywords": ["nextjs", "dark-mode", "theme", "cli"],
+  "author": "Hamza Niaz",
+  "license": "MIT",
+  "peerDependencies": {
+    "next": ">=13",
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.2.64",
+    "tsup": "^8.0.1",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "commander": "^12.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
